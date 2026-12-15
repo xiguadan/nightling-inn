@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 650" fill="none">
+<defs>
+  <radialGradient id="sky"><stop stop-color="#71618e" stop-opacity=".48"/><stop offset="1" stop-color="#342c4d" stop-opacity="0"/></radialGradient>
+  <linearGradient id="wall" x1="300" y1="230" x2="500" y2="520" gradientUnits="userSpaceOnUse"><stop stop-color="#a493b7"/><stop offset="1" stop-color="#756780"/></linearGradient>
+  <linearGradient id="roof" x1="300" y1="160" x2="450" y2="350" gradientUnits="userSpaceOnUse"><stop stop-color="#5e526e"/><stop offset="1" stop-color="#322a43"/></linearGradient>
+  <linearGradient id="window" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe4a2"/><stop offset="1" stop-color="#dba77c"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#f9cd8d" stop-opacity=".35"/><stop offset="1" stop-color="#f9cd8d" stop-opacity="0"/></radialGradient>
+  <linearGradient id="path" x1="380" y1="500" x2="440" y2="650" gradientUnits="userSpaceOnUse"><stop stop-color="#a394ae"/><stop offset="1" stop-color="#51455e" stop-opacity="0"/></linearGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
+  <pattern id="tiles" width="24" height="16" patternUnits="userSpaceOnUse"><path d="M0 14h24M12 0v14" stroke="#a799b8" stroke-opacity=".18" stroke-width="1.5"/></pattern>
+</defs>
+<ellipse cx="355" cy="294" rx="330" ry="295" fill="url(#sky)"/>
+<g fill="#dfd1e6"><circle cx="141" cy="141" r="2"/><circle cx="260" cy="62" r="1.5"/><circle cx="518" cy="108" r="2"/><circle cx="611" cy="209" r="1.6"/><circle cx="570" cy="320" r="1.5"/><circle cx="86" cy="295" r="1.6"/><circle cx="447" cy="65" r="1.5"/><circle cx="206" cy="216" r="1.3"/><circle cx="662" cy="351" r="1.5"/></g>
+<g stroke="#e8d4ae" stroke-width="1.7" stroke-linecap="round"><path d="M580 128v14m-7-7h14M180 84v10m-5-5h10M93 213v12m-6-6h12M637 273v9m-4.5-4.5h9M392 100v8m-4-4h8"/></g>
+<circle cx="558" cy="94" r="46" fill="url(#glow)"/>
+<path d="M574 53a34 34 0 1 0 15 57 36 36 0 0 1-15-57Z" fill="#eddbb4"/>
+<path d="M185 198c-26-14-37-4-54-6s-16-11-38-8m390 11c24-12 43-1 65-7s30-15 60-9" stroke="#a090b3" stroke-opacity=".25" stroke-width="3" stroke-linecap="round"/>
+<path d="M29 487c95-82 154-93 239-59s142 26 216-2 141 4 204 71v64H29Z" fill="#373047"/>
+<path d="M51 528c119-52 207-42 312-25s197-39 310 13v81H51Z" fill="#43384e"/>
+<ellipse cx="371" cy="534" rx="230" ry="48" fill="#211e32" opacity=".45"/>
+<!-- chimney and a curl of smoke -->
+<path d="M426 158V99h31v82" fill="#77677f" stroke="#30283e" stroke-width="3"/><path d="M421 98h41v13h-41Z" fill="#a18da5" stroke="#30283e" stroke-width="3"/>
+<path d="M440 84c-21-18 24-28 7-44s-11-22-2-27" stroke="#b2a4bb" stroke-opacity=".32" stroke-width="9" stroke-linecap="round"/>
+<!-- main building -->
+<path d="M222 297h249v219H222Z" fill="url(#wall)" stroke="#30283e" stroke-width="4"/>
+<path d="M471 297l76 38v167l-76 14Z" fill="#64566f" stroke="#30283e" stroke-width="4"/>
+<path d="M206 300 341 151l147 153Z" fill="url(#roof)" stroke="#30283e" stroke-width="5" stroke-linejoin="round"/>
+<path d="m341 151 85 12 139 173-77-32Z" fill="#44394f" stroke="#30283e" stroke-width="4" stroke-linejoin="round"/>
+<path d="m219 289 122-133 132 138Z" fill="url(#tiles)"/>
+<path d="M213 299h279v14H213Z" fill="#b5a0b8" stroke="#30283e" stroke-width="3"/>
+<path d="m492 301 70 34v13l-70-34Z" fill="#8c7795" stroke="#30283e" stroke-width="3"/>
+<path d="M243 325v180m108-187v180m99-180v180M232 413h229" stroke="#63516e" stroke-width="9"/>
+<path d="M243 325l109 88 98-85" stroke="#63516e" stroke-width="7"/>
+<!-- tall turret -->
+<path d="M170 299h74v219h-74Z" fill="#8b789d" stroke="#30283e" stroke-width="4"/>
+<path d="m156 302 51-127 51 127Z" fill="#51445f" stroke="#30283e" stroke-width="4" stroke-linejoin="round"/>
+<path d="m175 261 63 0m-70 17h77m-61-35h45m-39-18h31" stroke="#aa92b8" stroke-opacity=".35" stroke-width="2"/>
+<path d="M205 175v-29" stroke="#c3a5b5" stroke-width="3"/><path d="m207 146 26 8-26 7" fill="#c3a5b5"/>
+<path d="M160 301h95v12h-95Z" fill="#aa94b2" stroke="#30283e" stroke-width="3"/>
+<!-- warm window glows -->
+<circle cx="207" cy="352" r="54" fill="url(#glow)"/>
+<circle cx="296" cy="366" r="53" fill="url(#glow)"/>
+<circle cx="403" cy="366" r="53" fill="url(#glow)"/>
+<ellipse cx="353" cy="459" rx="80" ry="92" fill="url(#glow)"/>
+<g fill="url(#window)" stroke="#392e45" stroke-width="4"><path d="M189 375v-36a18 18 0 0 1 36 0v36Z"/><path d="M273 389v-43a22 22 0 0 1 44 0v43Z"/><path d="M380 389v-43a22 22 0 0 1 44 0v43Z"/><path d="M193 459v-33a14 14 0 0 1 28 0v33Z"/><path d="M489 386v-29l28 13v26Z"/><path d="M489 461v-31l28 2v35Z"/></g>
+<g stroke="#5f4454" stroke-width="3"><path d="M207 321v54m-18-25h36M295 325v64m-22-30h44m85-34v64m-22-30h44M207 413v45m-14-22h28m282-72v26m-14-14 28 13m-14 43v33m-14-18 28 5"/></g>
+<path d="M294 281v-32a30 30 0 0 1 60 0v32Z" fill="#dbbb89" stroke="#30283e" stroke-width="4"/>
+<path d="M324 220v60m-28-28h55" stroke="#5c4456" stroke-width="4"/>
+<path d="M300 281h48" stroke="#bca3bc" stroke-width="6"/>
+<!-- door and porch -->
+<path d="M324 517v-70a30 30 0 0 1 60 0v70Z" fill="#4a364d" stroke="#30283e" stroke-width="4"/>
+<path d="M333 465v-17a21 21 0 0 1 42 0v17Z" fill="#f4cf8e"/>
+<path d="M354 427v38" stroke="#5e4252" stroke-width="3"/><path d="M333 453h42" stroke="#5e4252" stroke-width="3"/>
+<path d="M336 477h35v30h-35Z" stroke="#8a6778" stroke-width="2"/><circle cx="374" cy="478" r="3" fill="#ebc68a"/>
+<path d="m306 515 97 0 10 12H297Z" fill="#a18b9f" stroke="#33283e" stroke-width="3"/><path d="M291 532h126l10 13H281Z" fill="#88758c" stroke="#33283e" stroke-width="3"/>
+<path d="M318 547c38 38 45 37 18 72h171c-44-31-59-59-106-74" fill="url(#path)"/>
+<!-- awning and hanging sign -->
+<path d="M277 423h151l-15-21H291Z" fill="#524257" stroke="#30283e" stroke-width="3"/>
+<path d="M277 423h151v10c-7 8-14 8-21 0-7 8-14 8-21 0-7 8-14 8-21 0-7 8-14 8-21 0-7 8-14 8-21 0-7 8-14 8-21 0-8 8-17 7-25-1Z" fill="#c49c98" stroke="#30283e" stroke-width="2"/>
+<path d="M450 369h76m-10 0v28m-51-28v28" stroke="#c6a1a4" stroke-width="3"/>
+<rect x="455" y="391" width="81" height="47" rx="7" fill="#393044" stroke="#c9a78c" stroke-width="2" transform="rotate(4 495 415)"/>
+<text x="495" y="414" text-anchor="middle" font-family="serif" font-size="14" letter-spacing="3" fill="#f3d8aa" transform="rotate(4 495 415)">夜 栖</text>
+<text x="495" y="430" text-anchor="middle" font-family="serif" font-size="8" letter-spacing="2" fill="#c7adc3" transform="rotate(4 495 415)">STAY AWHILE</text>
+<!-- vines and flower pots -->
+<g stroke="#788675" stroke-width="3" stroke-linecap="round"><path d="M455 507c-18-31 11-32-3-56s-6-43 7-57M236 505c-18-26 10-43-5-62"/></g>
+<g fill="#98a087"><ellipse cx="451" cy="481" rx="9" ry="4" transform="rotate(-35 451 481)"/><ellipse cx="458" cy="461" rx="10" ry="4" transform="rotate(35 458 461)"/><ellipse cx="452" cy="435" rx="10" ry="4" transform="rotate(-40 452 435)"/><ellipse cx="455" cy="412" rx="8" ry="4" transform="rotate(40 455 412)"/><ellipse cx="234" cy="479" rx="10" ry="4" transform="rotate(-35 234 479)"/><ellipse cx="234" cy="455" rx="10" ry="4" transform="rotate(35 234 455)"/></g>
+<path d="m260 501 6 26h23l6-26Z" fill="#a5787c" stroke="#382c41" stroke-width="2"/><g fill="#a5a88a"><ellipse cx="278" cy="489" rx="5" ry="17"/><ellipse cx="267" cy="492" rx="5" ry="13" transform="rotate(-40 267 492)"/><ellipse cx="289" cy="490" rx="5" ry="14" transform="rotate(40 289 490)"/></g>
+<!-- garden fence -->
+<g fill="#6f5b79" stroke="#30283e" stroke-width="2"><path d="m84 497 7-9 7 9v48H84Zm29-13 7-9 7 9v54h-14Zm31-8 7-9 7 9v57h-14Zm411 4 7-9 7 9v49h-14Zm32 8 7-9 7 9v47h-14Zm31 12 7-9 7 9v45h-14Z"/><path d="m78 515 84-18v9l-84 18Zm467-18 94 24v9l-94-24Z"/></g>
+<!-- little ghost at the door -->
+<ellipse cx="281" cy="558" rx="23" ry="6" fill="#211e32" opacity=".5"/>
+<path d="M257 548v-29a24 24 0 0 1 48 0v32l-9-6-9 8-10-7-10 6Z" fill="#d5cce4" stroke="#594963" stroke-width="2.5"/>
+<ellipse cx="273" cy="522" rx="3" ry="4" fill="#494052"/><ellipse cx="289" cy="522" rx="3" ry="4" fill="#494052"/><path d="M278 533q4 4 8 0" stroke="#92758f" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="266" cy="530" rx="4" ry="2" fill="#ba9aa8" opacity=".7"/><ellipse cx="296" cy="530" rx="4" ry="2" fill="#ba9aa8" opacity=".7"/>
+<!-- little dragon -->
+<ellipse cx="482" cy="558" rx="37" ry="8" fill="#211e32" opacity=".5"/>
+<path d="M505 545c35-18 42-2 24 7-10 5-20 0-28 1" fill="#9ca68b" stroke="#3d4240" stroke-width="2.5"/>
+<path d="m461 509-7-16 16 6m21 8 10-14 4 19" fill="#d2b291" stroke="#3d4240" stroke-width="2.5"/>
+<path d="M450 534c0-21 10-34 27-34s30 15 30 33v20h-57Z" fill="#a7b299" stroke="#3d4240" stroke-width="2.5"/>
+<path d="M467 553v-17c0-12 23-12 23 0v17" fill="#c8c3a7"/>
+<circle cx="466" cy="519" r="3" fill="#39413d"/><circle cx="487" cy="519" r="3" fill="#39413d"/><path d="M472 529q5 4 10 0" stroke="#4b5045" stroke-width="2" stroke-linecap="round"/>
+<path d="m450 531-11-9 1 19 11-3" fill="#8e9b81" stroke="#3d4240" stroke-width="2"/>
+<path d="M462 553h-13m45 0h14" stroke="#3d4240" stroke-width="5" stroke-linecap="round"/>
+<!-- a lantern -->
+<circle cx="589" cy="449" r="40" fill="url(#glow)"/><path d="M589 538V421q0-15-15-15h-9" stroke="#9e829e" stroke-width="3" stroke-linecap="round"/>
+<path d="M555 423h25l-3 31h-19Z" fill="#e7bd86" stroke="#5a425a" stroke-width="3"/><path d="m554 423 13-13 14 13" fill="#625066" stroke="#5a425a" stroke-width="3"/>
+<!-- foreground leaves -->
+<g stroke="#605a6b" stroke-width="3" stroke-linecap="round"><path d="M88 591q33-41 26-92m-4 61-24-17m26-2 23-18M599 600q-22-32-10-62m3 34 24-12m-24-3-19-9M156 602q18-27 14-60m-1 35 16-15m-17 2-14-9"/></g>
+<g fill="#777783"><ellipse cx="89" cy="546" rx="6" ry="15" transform="rotate(-48 89 546)"/><ellipse cx="132" cy="526" rx="6" ry="15" transform="rotate(38 132 526)"/><ellipse cx="115" cy="508" rx="5" ry="13"/><ellipse cx="610" cy="562" rx="6" ry="15" transform="rotate(55 610 562)"/><ellipse cx="577" cy="550" rx="5" ry="13" transform="rotate(-45 577 550)"/><ellipse cx="589" cy="537" rx="5" ry="12"/><ellipse cx="183" cy="560" rx="5" ry="13" transform="rotate(40 183 560)"/></g>
+<g fill="#d5bc9d"><circle cx="127" cy="453" r="2"/><circle cx="533" cy="478" r="2"/><circle cx="412" cy="572" r="2"/><circle cx="215" cy="561" r="1.5"/><circle cx="563" cy="568" r="1.5"/></g>
+</svg>

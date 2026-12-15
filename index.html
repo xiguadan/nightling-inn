@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#201c35">
+  <meta name="description" content="午夜过后，一间只收留怪物的旅店亮起了灯。12个故事选择，找到你的店主类型，看见自己的情绪需求与人际边界。">
+  <title>夜栖旅店 · 收留怪物，也安放自己</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./storybook.css">
+  <script src="./content.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="forest-backdrop" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a href="#" class="brand" aria-label="夜栖旅店，返回首页"><span class="brand-mark" aria-hidden="true">☾</span><span>夜栖旅店</span></a>
+    <nav aria-label="主导航"><button id="sound" class="sound-button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4H4Zm13-2c3 2 3 6 0 8"/></svg><span>雨声 · 关</span></button></nav>
+  </header>
+  <main id="app"></main>
+  <footer class="site-footer"><span>☾ 收留怪物，也安放自己。</span><button class="nav-link" data-dialog="about">关于这趟旅程</button></footer>
+  <dialog id="dialog"><div class="dialog-top"><span class="eyebrow" id="dialog-eyebrow">NIGHTLING INN</span><button class="icon-button" id="dialog-close" aria-label="关闭弹窗">×</button></div><div id="dialog-body"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
