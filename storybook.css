@@ -13,3 +13,7 @@ body{background:var(--bg);font-size:16px}body>header,body>main,body>footer{posit
 @media(max-width:760px){body[data-screen=quiz] .quiz-shell{padding-bottom:126px}.quiz-actions{position:fixed;bottom:0;left:0;right:0;z-index:10;padding:13px 22px calc(13px + env(safe-area-inset-bottom));margin:0;background:linear-gradient(180deg,#2c203bf0,#261b34fa);border-top:1px solid #d6afd32b;backdrop-filter:blur(15px);box-shadow:0 -8px 35px #1e152b40}.quiz-actions .primary{min-width:170px}.quiz-actions .text-button{min-height:48px;padding:9px 0}.quiz-top{padding-top:0}}
 @media(prefers-reduced-motion:reduce){.fireflies i{animation:none}}
 @media print{.forest-backdrop,.fireflies{display:none}.result-card{background:#fff!important}.result-en{display:none}.result-main{display:grid}.result-method{display:none}.result-grid{display:grid}.result-intro,.insight p,.guest-note p,.practice-card p{font-size:13px}.result-heading h1{color:#34233e}.result-quote{color:#6c4b30!important}.result-monster .creature{print-color-adjust:exact;-webkit-print-color-adjust:exact}.result-actions{display:none}.result-title{color:#30243f}.result-monster small,.result-monster p{color:#58415f!important}.dimension-labels,.dimension-labels strong{color:#58415f!important}.result-shell{padding:0}}
+
+@media(max-width:760px){.forest-backdrop{background-image:linear-gradient(180deg,#21182edb,#21182ef5 70%),url('./assets/inn-storybook-mobile.jpg')}}
+
+.welcome-scene picture{display:block;width:100%;height:100%}
