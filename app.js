@@ -169,7 +169,7 @@
     dialog.scrollTop = 0;
   }
   function showAbout() {
-    openDialog('A LETTER TO THE INNKEEPER',`<h2>亲爱的临时店主：</h2><p>你继承了一间只在午夜营业的旅店。客人们有角、有刺、有一肚子雷雨，也有许多说不清的小心事。</p><p>这一晚，你会做出 12 个选择。没有需要你扮演的“完美店主”，只有你此刻自然的反应。</p><div class="about-points"><div><strong>12</strong>个故事选择</div><div><strong>6</strong>种店主画像</div><div><strong>1</strong>份自己的手册</div></div><p>天亮时，你会看到自己的关照方式、容易忽略的消耗、适合同行的人，以及一句可以带回生活的话。</p><p class="about-small">这是一场原创的趣味自我探索，不是经过心理测量学验证的量表，也不用于诊断。结果会随情境和心情变化。选择只保存在当前浏览器，不会上传到旅店。</p>`);
+    openDialog('A LETTER TO THE INNKEEPER',`<h2>亲爱的临时店主：</h2><p>你继承了一间只在午夜营业的旅店。客人们有角、有刺、有一肚子雷雨，也有许多说不清的小心事。</p><p>这一晚，你会做出 12 个选择。没有需要你扮演的“完美店主”，只有你此刻自然的反应。</p><div class="about-points"><div><strong>12</strong>个故事选择</div><div><strong>12</strong>种店主类型</div><div><strong>1</strong>份自己的手册</div></div><p>天亮时，你会看到自己的关照方式、容易忽略的消耗、适合同行的人，以及一句可以带回生活的话。</p><p class="about-small">这是一场原创的趣味自我探索，不是经过心理测量学验证的量表，也不用于诊断。结果会随情境和心情变化。选择只保存在当前浏览器，不会上传到旅店。</p>`);
   }
 
   async function copy(value,message) {
